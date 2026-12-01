@@ -75,4 +75,3 @@ The [Releases](https://github.com/unpins/sox/releases) page has standalone binar
   encoding (MP2 decoding works), and reading MP3 ID3 tags — `soxi` shows no
   title or artist, though SoX still writes them when it encodes an MP3.
 - MP3 encoding (LAME) is included.
-- Windows is built with mingw.
